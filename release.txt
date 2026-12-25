@@ -1,6 +1,10 @@
-MEYCIQD2artBusHlh+DzupGAJNIjgxlJPi0Y0GszxMNH3Keo5QIhAK3YPECMLT4/UuQaB7/amZmSLKDTOXdaP78yh11wyJpd
+MEUCIB3AvumyEmwB3uij8uF9O0sBOglB9lZ6r0IzeIVWhQdPAiEA2X+U9PK5ZOJ9u+AeOkm8kcbaenTMm/OgH26aJ66zG80=
 fixxxo-drivers 1
-version	3.1.1
-ar	تحديث تجريبي للتأكد من عمل التحديث التلقائي.
-en	Trial update to confirm that automatic updates work.
-file	FixxxoDrivers.exe	7469568	942193bd5d579e3e66510bd6c71fb1ca078b43be0222f3322b83799ce1e47aea	2947267
+version	3.1.2
+ar	إصلاح فتح إدارة الأجهزة من فيكسي.
+ar	زر «تثبيت الآن» أوضح في مكتبة التعريفات.
+ar	Visual C++ تحت مكتبة التعريفات، وقوائم بألوان البرنامج.
+en	Device Manager opens from FIXXY again.
+en	A clearer Install now button in the Driver Library.
+en	Visual C++ sits below the Driver Library, and menus follow the app colors.
+file	FixxxoDrivers.exe	7476736	c1f33bce7d9894b53509b2b500f6aa60dd0a3daf1a23b42049cf437e16f555e8	2948942
