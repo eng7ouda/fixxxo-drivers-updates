@@ -1,10 +1,8 @@
-MEUCIB3AvumyEmwB3uij8uF9O0sBOglB9lZ6r0IzeIVWhQdPAiEA2X+U9PK5ZOJ9u+AeOkm8kcbaenTMm/OgH26aJ66zG80=
+MEYCIQCTXLlaUfcpTCXQ5wPCatVus5LJU8Teyu7QzMiqaVnEJQIhAOktzIRff8Gaecgesam9D7j4X+MHHtGbfM99JYJH0bKx
 fixxxo-drivers 1
-version	3.1.2
-ar	إصلاح فتح إدارة الأجهزة من فيكسي.
-ar	زر «تثبيت الآن» أوضح في مكتبة التعريفات.
-ar	Visual C++ تحت مكتبة التعريفات، وقوائم بألوان البرنامج.
-en	Device Manager opens from FIXXY again.
-en	A clearer Install now button in the Driver Library.
-en	Visual C++ sits below the Driver Library, and menus follow the app colors.
-file	FixxxoDrivers.exe	7476736	c1f33bce7d9894b53509b2b500f6aa60dd0a3daf1a23b42049cf437e16f555e8	2948942
+version	3.1.3
+ar	فيكسي ينبهك قبل الصلاة بـ 10 دقائق وعند دخول وقتها.
+ar	تختار مدة التنبيه من الأذكار ومواقيت الصلاة.
+en	FIXXY reminds you 10 minutes before each prayer and when it starts.
+en	Change the minutes in Adhkar & prayer times.
+file	FixxxoDrivers.exe	7482880	cc9c4781cd749b65d23bf8ccb24a07d095a7bd158910e9a834001881d46651a5	2951051
