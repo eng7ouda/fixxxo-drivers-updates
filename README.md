@@ -21,3 +21,7 @@ Phone driver manager for Windows.
 Open the file after downloading it. It fetches the full setup (283 MB) and starts it. For a computer without internet, choose "Save full setup" and keep it on a USB drive.
 
 Installed copies get their official signed updates from this repository. Do not rename, delete or make it private: updates would stop.
+
+## Fixxy
+
+`Fixxy-Setup.exe`: فيكسي لوحده، للأذكار والصلاة على النبي ﷺ ومواقيت الصلاة. / FIXXY on its own: dhikr, salawat and prayer times.
